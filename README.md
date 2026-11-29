@@ -35,7 +35,7 @@ Building practical digital solutions across **AI, Web, Mobile Apps, and IoT** fr
 - 🚀 Currently building **[Rabkaera AI Agent Assist](https://rabkaera.vercel.app)**, a multi-channel RAG customer support co-pilot with local PII masking and Human-in-the-Loop workflow
 - 🛠️ Focused on **Applied AI (RAG & LLM systems)**, **Full-Stack Web**, **Mobile Development**, and **IoT / Robotics**
 - 💬 Open to discussing **AI Engineering, Next.js, FastAPI, Flutter, IoT, or product architecture** via [Issues](https://github.com/akbarekaputra01/akbarekaputra01/issues) or email
-- ⚡ Fun fact: naturally forgetful, saved by obsessive note-taking
+- ⚡ Fun fact: My human memory has terrible RAM, which is probably why I ended up building RAG systems
 
 <br/>
 
