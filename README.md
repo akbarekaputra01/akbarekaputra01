@@ -13,7 +13,7 @@ Building practical digital solutions across **AI, Web, Mobile Apps, and IoT** fr
 <a href="https://github.com/rabkaera-hq" target="_blank">
   <img src="https://img.shields.io/badge/rabkaera--hq-0B0B0C?style=for-the-badge&logo=github&logoColor=FEAD1E" alt="Rabkaera GitHub" />
 </a>
-<a href="https://akbarekaputra01-portfolio.vercel.app" target="_blank">
+<a href="https://akbarekaputra01.vercel.app" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/akbar-eka-putra-82a468243/" target="_blank">
