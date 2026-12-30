@@ -39,6 +39,13 @@ Building practical digital solutions across **AI, Web, Mobile Apps, and IoT** fr
 
 <br/>
 
+### Featured Projects
+
+- 🤖 **[rabkaera-ai-agent-assist](https://github.com/akbarekaputra01/rabkaera-ai-agent-assist)** - Multi-channel RAG customer support co-pilot (FastAPI, ChromaDB, Chrome Extension MV3, local PII masking)
+- 🌐 **[rabkaera-hq/rabkaera](https://github.com/rabkaera-hq/rabkaera)** - Official website for Rabkaera built with Next.js, TypeScript, and Tailwind CSS
+
+<br/>
+
 ### Tech Stack
 
 <div align="center">
