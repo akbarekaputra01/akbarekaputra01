@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --jet: #0b0b0c;
+  --dark-card: #141417;
+  --canvas: #ffffff;
+  --surface: #f6f5f2;
+  --amber: #fead1e;
+  --slate: #52525b;
+}
+
+@theme inline {
+  --color-jet: var(--jet);
+  --color-dark-card: var(--dark-card);
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-amber: var(--amber);
+  --color-slate-muted: var(--slate);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--jet);
+  color: var(--jet);
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--jet);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: #fead1e;
+  color: #0b0b0c;
+}
