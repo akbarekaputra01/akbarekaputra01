@@ -68,7 +68,7 @@ Building practical digital solutions across **AI, Web, Mobile Apps, and IoT** fr
 
 <div align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=akbarekaputra01&count_private=true&theme=dark&hide_border=true&background=0B0B0C&ring=FEAD1E&fire=FEAD1E&currStreakLabel=FEAD1E&border_radius=10" alt="Streak Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=akbarekaputra01&count_private=true&show_icons=true&theme=dark&hide_border=true&bg_color=0B0B0C&title_color=FEAD1E&icon_color=FEAD1E&rank_icon=github&border_radius=10" alt="GitHub Stats" />
+  <img height="170" src="https://raw.githubusercontent.com/akbarekaputra01/akbarekaputra01/output/github-stats.svg" alt="GitHub Stats" />
   <br/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akbarekaputra01&hide=HTML&langs_count=8&layout=compact&theme=dark&hide_border=true&bg_color=0B0B0C&title_color=FEAD1E&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="Top Languages" />
+  <img height="150" src="https://raw.githubusercontent.com/akbarekaputra01/akbarekaputra01/output/top-langs.svg" alt="Top Languages" />
 </div>
