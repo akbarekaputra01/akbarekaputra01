@@ -1,0 +1,59 @@
+<svg width="495" height="168" viewBox="0 0 495 168" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <title>Most Used Languages</title>
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="25" y="49" width="445" height="9" rx="4.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.75" y="0.75" width="493.5" height="166.5" rx="9.5" fill="#0B0B0C" stroke="#1F1F24" stroke-width="1.5"/>
+
+  <text x="25" y="34" fill="#FEAD1E" font-size="17" font-weight="700" letter-spacing="-0.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Most Used Languages</text>
+  <text x="470" y="34" fill="#71717A" font-size="10.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Top 8 · Weighted</text>
+
+  <rect x="25" y="49" width="445" height="9" rx="4.5" fill="#1F1F24"/>
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="25" y="49" width="219" height="9" fill="#DA5B0B"/><rect x="244" y="49" width="105" height="9" fill="#f1e05a"/><rect x="349" y="49" width="34" height="9" fill="#3572A5"/><rect x="383" y="49" width="30" height="9" fill="#663399"/><rect x="413" y="49" width="19" height="9" fill="#4F5D95"/><rect x="432" y="49" width="13" height="9" fill="#00B4AB"/><rect x="445" y="49" width="13" height="9" fill="#F05138"/><rect x="458" y="49" width="12" height="9" fill="#A97BFF"/>
+  </g>
+
+  
+  <g>
+    <circle cx="29.5" cy="78" r="4.5" fill="#DA5B0B"/>
+    <text x="40" y="82" fill="#E4E4E7" font-size="12.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Jupyter Notebook</text>
+    <text x="228" y="82" fill="#A1A1AA" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">49.2%</text>
+  </g>
+  <g>
+    <circle cx="29.5" cy="100" r="4.5" fill="#f1e05a"/>
+    <text x="40" y="104" fill="#E4E4E7" font-size="12.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">JavaScript</text>
+    <text x="228" y="104" fill="#A1A1AA" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">23.7%</text>
+  </g>
+  <g>
+    <circle cx="29.5" cy="122" r="4.5" fill="#3572A5"/>
+    <text x="40" y="126" fill="#E4E4E7" font-size="12.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Python</text>
+    <text x="228" y="126" fill="#A1A1AA" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">7.6%</text>
+  </g>
+  <g>
+    <circle cx="29.5" cy="144" r="4.5" fill="#663399"/>
+    <text x="40" y="148" fill="#E4E4E7" font-size="12.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">CSS</text>
+    <text x="228" y="148" fill="#A1A1AA" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">6.8%</text>
+  </g>
+  <g>
+    <circle cx="266.5" cy="78" r="4.5" fill="#4F5D95"/>
+    <text x="277" y="82" fill="#E4E4E7" font-size="12.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">PHP</text>
+    <text x="470" y="82" fill="#A1A1AA" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4.3%</text>
+  </g>
+  <g>
+    <circle cx="266.5" cy="100" r="4.5" fill="#00B4AB"/>
+    <text x="277" y="104" fill="#E4E4E7" font-size="12.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Dart</text>
+    <text x="470" y="104" fill="#A1A1AA" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3.0%</text>
+  </g>
+  <g>
+    <circle cx="266.5" cy="122" r="4.5" fill="#F05138"/>
+    <text x="277" y="126" fill="#E4E4E7" font-size="12.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Swift</text>
+    <text x="470" y="126" fill="#A1A1AA" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2.8%</text>
+  </g>
+  <g>
+    <circle cx="266.5" cy="144" r="4.5" fill="#A97BFF"/>
+    <text x="277" y="148" fill="#E4E4E7" font-size="12.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Kotlin</text>
+    <text x="470" y="148" fill="#A1A1AA" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2.6%</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Akbar Eka Putra&apos;s GitHub Stats">
+  <title>Akbar Eka Putra&apos;s GitHub Stats</title>
+  <rect x="0.75" y="0.75" width="493.5" height="193.5" rx="9.5" fill="#0B0B0C" stroke="#1F1F24" stroke-width="1.5"/>
+
+  <text x="25" y="36" fill="#FEAD1E" font-size="17.5" font-weight="700" letter-spacing="-0.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Akbar Eka Putra&apos;s GitHub Stats</text>
+
+  
+  <g transform="translate(25, 55)">
+    <svg width="15" height="15" viewBox="0 0 16 16"><polygon points="8,1.6 9.95,5.55 14.3,6.18 11.15,9.25 11.9,13.6 8,11.55 4.1,13.6 4.85,9.25 1.7,6.18 6.05,5.55" fill="#FEAD1E"/></svg>
+    <text x="24" y="12" fill="#E4E4E7" font-size="13" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Total Stars Earned</text>
+    <text x="271" y="12" fill="#FFFFFF" font-size="13.5" font-weight="700" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4</text>
+  </g>
+  <g transform="translate(25, 80)">
+    <svg width="15" height="15" viewBox="0 0 16 16"><line x1="1.5" y1="8" x2="14.5" y2="8" stroke="#FEAD1E" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="8" r="3" fill="#0B0B0C" stroke="#FEAD1E" stroke-width="1.8"/></svg>
+    <text x="24" y="12" fill="#E4E4E7" font-size="13" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Total Commits (1Y)</text>
+    <text x="271" y="12" fill="#FFFFFF" font-size="13.5" font-weight="700" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1,406</text>
+  </g>
+  <g transform="translate(25, 105)">
+    <svg width="15" height="15" viewBox="0 0 16 16"><line x1="4.5" y1="5" x2="4.5" y2="11" stroke="#FEAD1E" stroke-width="1.6" stroke-linecap="round"/><path d="M11.5 11V6.8a2.3 2.3 0 0 0-2.3-2.3H7.4" fill="none" stroke="#FEAD1E" stroke-width="1.6" stroke-linecap="round"/><circle cx="4.5" cy="3.5" r="1.8" fill="#0B0B0C" stroke="#FEAD1E" stroke-width="1.5"/><circle cx="4.5" cy="12.5" r="1.8" fill="#0B0B0C" stroke="#FEAD1E" stroke-width="1.5"/><circle cx="11.5" cy="12.5" r="1.8" fill="#0B0B0C" stroke="#FEAD1E" stroke-width="1.5"/></svg>
+    <text x="24" y="12" fill="#E4E4E7" font-size="13" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Total Pull Requests</text>
+    <text x="271" y="12" fill="#FFFFFF" font-size="13.5" font-weight="700" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">572</text>
+  </g>
+  <g transform="translate(25, 130)">
+    <svg width="15" height="15" viewBox="0 0 16 16"><polyline points="1.5,8.5 4.5,8.5 6.4,3.2 9.5,12.8 11.5,8.5 14.5,8.5" fill="none" stroke="#FEAD1E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <text x="24" y="12" fill="#E4E4E7" font-size="13" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Total Contributions</text>
+    <text x="271" y="12" fill="#FFFFFF" font-size="13.5" font-weight="700" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1,967</text>
+  </g>
+  <g transform="translate(25, 155)">
+    <svg width="15" height="15" viewBox="0 0 16 16"><rect x="2.8" y="2" width="10.4" height="12" rx="1.8" fill="none" stroke="#FEAD1E" stroke-width="1.6"/><line x1="2.8" y1="10.6" x2="13.2" y2="10.6" stroke="#FEAD1E" stroke-width="1.4"/><line x1="5.6" y1="5.4" x2="10.4" y2="5.4" stroke="#FEAD1E" stroke-width="1.4" stroke-linecap="round"/></svg>
+    <text x="24" y="12" fill="#E4E4E7" font-size="13" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Public Repositories</text>
+    <text x="271" y="12" fill="#FFFFFF" font-size="13.5" font-weight="700" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">38</text>
+  </g>
+
+  <line x1="322" y1="54" x2="322" y2="168" stroke="#1F1F24" stroke-width="1.2"/>
+
+  <g transform="translate(408, 108)">
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#27272A" stroke-width="6.5"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#FEAD1E" stroke-width="6.5" stroke-linecap="round"
+      stroke-dasharray="289.03" stroke-dashoffset="43.57"
+      transform="rotate(-90)"/>
+    <text x="0" y="3" fill="#FFFFFF" font-size="25" font-weight="800" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">A++</text>
+    <text x="0" y="21" fill="#FEAD1E" font-size="9.5" font-weight="700" letter-spacing="1.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">RANK</text>
+  </g>
+</svg>
